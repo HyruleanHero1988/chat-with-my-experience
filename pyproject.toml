@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chat-with-my-experience"
+version = "0.1.0"
+description = "RAG chatbot over professional work journals with strong filtering."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit",
+  "fastapi",
+  "uvicorn",
+  "langchain",
+  "langchain-openai",
+  "langchain-community",
+  "langchain-chroma",
+  "chromadb",
+  "pydantic",
+  "pydantic-settings",
+  "boto3",
+  "pypdf",
+  "python-dotenv",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
